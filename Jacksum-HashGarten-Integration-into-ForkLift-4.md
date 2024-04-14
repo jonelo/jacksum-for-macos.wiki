@@ -1,5 +1,3 @@
-# Jacksum/HashGarten Integration in ForkLift 4
-
 ## What is ForkLift 4
 
 [ForkLift 4](https://binarynights.com) is a commercial file manager on macOS. A free trial is available. 
