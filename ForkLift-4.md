@@ -12,7 +12,7 @@ To call HashGarten from ForkLift you can enter suitable values to the dialog box
 
 <img width="813" alt="Add the calc hash values action to ForkLift's Tool Editor" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/784cb430-083d-46d3-a73c-5c72a631081d">
 
-Press the Save button to store the script.
+Press the Save button to store the script. ForkLift 4 stores the short script you entered to a SQLite 3.x database.
 Repeat the actions you want for each Tool.
 
  
@@ -36,3 +36,5 @@ And now you can select files and folders in Forklift, and select one of the tool
 From here, HashGarten resp. Jacksum takes over.
 
 <img width="715" alt="HashGarten called from ForkLift 4" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/11728b58-523b-4ebe-a93b-b5ce8d631f97">
+
+
