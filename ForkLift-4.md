@@ -6,11 +6,12 @@
 
 At first you need to install the File Browser Integration for macOS which installs all required binary files. However, since ForkLift does not to support Apple Script, but comes with a proprietary solution, you have to add/edit some scripts manually.
 
-Open ForkLift, select "Commands", "Manage Tools ...", and push the + button.
+Open ForkLift 4, select "Commands", "Manage Tools ...", and push the + button.
 
 To call HashGarten from ForkLift you can enter suitable values to the dialog box.
 
-<img width="813" alt="Add the calc hash values action to ForkLift's Tool Editor" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/784cb430-083d-46d3-a73c-5c72a631081d">
+<img width="813" alt="Add the calc hash values action to ForkLift's Tool Editor" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/582a7ea6-4847-483f-b0ef-7d358db1ab37">
+
 
 Press the Save button to store the script. ForkLift 4 stores the short script you entered to a SQLite 3.x database.
 Repeat the actions you want for each Tool.
@@ -18,9 +19,9 @@ Repeat the actions you want for each Tool.
  
 | Name of the tool        | Command                                                              |
 |-------------------------|----------------------------------------------------------------------|
-| 1) Calc Hash Values     | `/Applications/Jacksum/jacksum.sh cmd_calc $SOURCE_SELECTION_PATHS`  |
-| 2) Check Data Integrity | `/Applications/Jacksum/jacksum.sh cmd_check $SOURCE_SELECTION_PATHS` |
-| 3) Customized Output    | `/Applications/Jacksum/jacksum.sh cmd_cust $SOURCE_SELECTION_PATHS`  |
+| 1) Calc Hash Values     | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_calc $SOURCE_SELECTION_PATHS`  |
+| 2) Check Data Integrity | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_check $SOURCE_SELECTION_PATHS` |
+| 3) Customized Output    | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_cust $SOURCE_SELECTION_PATHS`  |
 
 
 When you are done with it, the Tools window should like this:
