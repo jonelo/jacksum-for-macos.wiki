@@ -14,7 +14,12 @@ Open a text editor and create the `1) Calc Hash Values.sh` script with the follo
 /Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_calc "$@"
 ```
 
-Repeat the step above for all scripts you want:
+### 2. Make the script executable:
+```
+% chmod +x "1) Calc Hash Values.sh"
+```
+
+### 3. Repeat the steps above for all scripts you want:
 
 | Name of the script         | Command                                                                     |
 |----------------------------|-----------------------------------------------------------------------------|
@@ -23,7 +28,7 @@ Repeat the step above for all scripts you want:
 | 3) Customized Output.sh    | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_cust "$@"`  |
 | 4) Edit Script.sh          | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_edit`       | 
 
-### 2. Select one of the scripts
+### 4. Select one of the scripts
 
 See also https://www.fileside.app/faq/#can-i-run-shell-scripts-on-files
 
