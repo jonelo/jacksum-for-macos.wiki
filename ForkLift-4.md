@@ -17,11 +17,12 @@ Press the Save button to store the script. ForkLift 4 stores the short script yo
 Repeat the actions you want for each Tool.
 
  
-| Name of the tool        | Command                                                              |
-|-------------------------|----------------------------------------------------------------------|
+| Name of the tool        | Command                                                                                        |
+|-------------------------|------------------------------------------------------------------------------------------------|
 | 1) Calc Hash Values     | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_calc $SOURCE_SELECTION_PATHS`  |
 | 2) Check Data Integrity | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_check $SOURCE_SELECTION_PATHS` |
 | 3) Customized Output    | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_cust $SOURCE_SELECTION_PATHS`  |
+| 4) Edit Script          | `/Applications/HashGarten.app/Contents/MacOS/bin/jacksum.sh cmd_edit`                          |
 
 
 When you are done with it, the Tools window should like this:
