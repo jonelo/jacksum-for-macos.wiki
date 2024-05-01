@@ -38,7 +38,7 @@ When you are done with it, the Tools window should like this:
 Close that dialog.
 
 
-#### 3. Use it
+### 3. Use it
 
 And now you can select files and folders in Forklift, and select one of the tools from the "Commands" menu.
 
