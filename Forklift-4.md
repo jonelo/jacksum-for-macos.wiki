@@ -1,6 +1,6 @@
-## What is ForkLift 4
+## What is Forklift 4
 
-[ForkLift 4](https://binarynights.com) is a commercial file manager on macOS. A free trial is available. 
+[Forklift 4](https://binarynights.com) is a commercial file manager on macOS. A free trial is available. 
 
 ## How to integrate Jacksum/HashGarten
 
@@ -11,15 +11,15 @@ See also https://github.com/jonelo/jacksum-for-macos?tab=readme-ov-file#installa
 
 ### 2. Create some scripts
 
-Since ForkLift does not to support Apple Script, but comes with a proprietary solution, you have to add/edit some scripts manually.
+Since Forklift does not to support Apple Script, but comes with a proprietary solution, you have to add/edit some scripts manually.
 
-Open ForkLift 4, select "Commands", "Manage Tools ...", and push the + button.
+Open Forklift 4, select "Commands", "Manage Tools ...", and push the + button.
 
-To call HashGarten from ForkLift you can enter suitable values to the dialog box.
+To call HashGarten from Forklift you can enter suitable values to the dialog box.
 
-<img width="813" alt="Add the calc hash values action to ForkLift's Tool Editor" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/582a7ea6-4847-483f-b0ef-7d358db1ab37">
+<img width="813" alt="Add the calc hash values action to Forklift's Tool Editor" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/582a7ea6-4847-483f-b0ef-7d358db1ab37">
 
-Press the Save button to store the script. ForkLift 4 stores the short script you entered to a SQLite 3.x database.
+Press the Save button to store the script. Forklift 4 stores the short script you entered to a SQLite 3.x database.
 Repeat the actions you want for each Tool.
 
  
@@ -46,4 +46,4 @@ And now you can select files and folders in Forklift, and select one of the tool
 
 From here, HashGarten resp. Jacksum takes over.
 
-<img width="715" alt="HashGarten called from ForkLift 4" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/11728b58-523b-4ebe-a93b-b5ce8d631f97">
+<img width="715" alt="HashGarten called from Forklift 4" src="https://github.com/jonelo/jacksum-fbi-macos/assets/10409423/11728b58-523b-4ebe-a93b-b5ce8d631f97">
