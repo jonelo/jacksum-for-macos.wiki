@@ -2,8 +2,10 @@
 
 ## 1. Download and install the Platypus command line tool
 
-The .app will be created by the Platypus command line tool. Platypus is a great tool create Mac apps from command line scripts.
+The .app will be created by the Platypus command line tool. Platypus is a great tool to create Mac apps from command line scripts.
 Go to https://sveinbjorn.org/platypus, download and open Platypus, select "Settings..." from the Platypus menu and install the command line tool.
+
+You need to install resp. update the Platypus command line tool explicitly. Open the Platypus app, go to Platypus, select Settings..., and update or install the command line tool. 
 
 ## 2. Clone the sources
 
@@ -41,6 +43,7 @@ FILE=https://github.com/jonelo/jacksum-for-linux/releases/download/v2.9.0/jacksu
 cd resources/app/HashGarten.app/Contents/MacOS/lib/
 mkdir -p /tmp/$$
 curl -L -o /tmp/$$/my.tar.bz2 $FILE
+cd /tmp/$$
 tar xfvj my.tar.bz2 "jacksum-for-linux/*.jar"
 cd -
 rm *.jar
@@ -67,7 +70,7 @@ APP_JAR_FILE_HASHGARTEN=...
 APP_JAR_FILE_FLATLAF=...
 ```
 
-`vi resources/HashGarten.app/contents/MacOS/bin/jacksum.sh`
+`vi resources/app/HashGarten.app/Contents/MacOS/bin/jacksum.sh`
 
 and change
 
@@ -76,13 +79,25 @@ HASHGARTEN_JAR=...
 JACKSUM_JAR=...
 ```
 
-`vi resources/HashGarten.app/contents/MacOS/bin/launcher`
+and any other comment/code you want to change (Copyright year, 
+
+`vi resources/app/HashGarten.app/Contents/MacOS/bin/launcher`
 
 and change
 
 ```
 MAIN_JAR="HashGarten...
 ```
+
+`vi resources/app/install.command`
+
+and change
+
+```
+JACKSUM_VERSION=...
+```
+
+and any other old version number to the new one.
 
 ## Update the JRE .tar.gz
 
@@ -99,6 +114,14 @@ MAIN_JAR="HashGarten...
 - Google Chrome
 - [GitHub Markdown Printer](https://github.com/jerry1100/github-markdown-printer)
 
+### Build the app and dmg
+
+```
+% ./bin/make_all.sh
+```
+
+Finder will show the artefakt.
+
 ### Make a screenshot from the current installer .app
 
 1. Open the .dmg
@@ -112,12 +135,13 @@ MAIN_JAR="HashGarten...
 1. Open Google Chrome
 2. Go to https://github.com/jonelo/jacksum-for-macos
 3. Edit the GitHub markup page
-4. Paste the new image
-5. Save the markup
+4. Paste the new image and remove the old one
+5. Make other changes such as updating the verison number, updating other screenshots where the version number is visible
+6. Save the markup
 
 ### Replace the old readme.pdf with the new one
 
-1. Print the Markup page using GitHub Markdown Printer
+1. Print the Markup page using GitHub Markdown Printer (GMP)
 2. Save the pdf to `resources/dmg/readme.pdf`
 
 
@@ -126,6 +150,11 @@ MAIN_JAR="HashGarten...
 `vi resources/dmg/release_notes.txt`
 
 
+## Build the app and dmg again
+
+```
+% ./bin/make_all.sh
+```
 
 # Interna of the installation app
 
@@ -138,7 +167,7 @@ Once the script has been compiled by Platypus, the installer app requires macOS 
 The script source can be revealed again by typing
 ```
 % cd /Volumes/Jacksum\ for\ macOS/
-% cat ./Jacksum\ 3.7.0\ for\ macOS.app/Contents/Resources/script
+% cat ./Jacksum\ 3.4.0\ for\ macOS.app/Contents/Resources/script
 ```
 
-The source code of the generated and compiled applescripts can be relealed again by opening the .scpt files (located in the appropriate script folders) usiing the Apple Script Editor or osadecompile.
+The source code of the generated and compiled applescripts can be relealed again by opening the .scpt files (located in the appropriate script folders) using the Apple Script Editor or osadecompile.
