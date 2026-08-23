@@ -38,16 +38,12 @@ That will build the .app and wrap it in a .dmg. You find both the .app and the .
 
 ### Get the latest jacksum*.jar, HashGarten*.jar, and flatlaf*.jar
 
+update `config/update_app.cfg`
+
+and run 
+
 ```
-FILE=https://github.com/jonelo/jacksum-for-linux/releases/download/v2.9.0/jacksum-3.7.0-hashgarten-0.18.0-for-linux-2.9.0.tar.bz2
-cd resources/app/HashGarten.app/Contents/MacOS/lib/
-mkdir -p /tmp/$$
-curl -L -o /tmp/$$/my.tar.bz2 $FILE
-cd /tmp/$$
-tar xfvj my.tar.bz2 "jacksum-for-linux/*.jar"
-cd -
-rm *.jar
-cp /tmp/$$/jacksum-for-linux/*.jar .
+./bin/update_app.sh
 ```
 
 ### Update the configs
