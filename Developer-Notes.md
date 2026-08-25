@@ -38,13 +38,12 @@ That will build the .app and wrap it in a .dmg. You find both the .app and the .
 
 ### Get the latest jacksum*.jar, HashGarten*.jar, and flatlaf*.jar
 
-update `config/update_app.cfg`
+update `config/update_app.cfg` and run `bin/update_app.sh`
 
-and run 
+### Update the JREs for both x64 and Apple silicon
 
-```
-./bin/update_app.sh
-```
+update `config/update_jres.cfg` and run `bin/update_jres.sh`
+
 
 ### Update the configs
 
@@ -94,13 +93,6 @@ JACKSUM_VERSION=...
 ```
 
 and any other old version number to the new one.
-
-## Update the JRE .tar.gz
-
-1. Go to https://adoptium.net/de/download/
-2. Download the latest JREs for the architectures x64 and aarch64. If downloaded, macOS extracts the .tar.gz to .tar
-3. Save the .tar files to resources/app/
-4. Repack the .tar files again using gzip
 
 
 ## Update the readme.pdf
